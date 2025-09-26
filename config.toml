@@ -1,0 +1,5 @@
+[discord]
+token = ""
+
+[ollama]
+model = "llama2-uncensored" 
